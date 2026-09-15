@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UCK Designs — Independent graphic design studio by Uğur Can Kaya crafting bold identities, digital experiences and visuals that make brands stand out.">
+  <meta name="theme-color" content="#1D1D1B">
+  <title>UCK Designs — Uğur Can Kaya | Independent Graphic Designer</title>
+
+  <!-- Google Fonts: Syne (Editorial Display) & Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Fixed Header -->
+  <header id="main-header" class="site-header">
+    <div class="container header-container">
+      <a href="#hero" class="brand-logo-link" aria-label="UCK Designs Home">
+        <img src="./assets/logo.png" alt="UCK Designs Logo" class="brand-logo" width="120" height="60">
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="#work" class="nav-link">Work</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn-talk" id="header-talk-btn">
+          <span>Let's Talk</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="toggle-bar"></span>
+          <span class="toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <img src="./assets/logo.png" alt="UCK Designs Logo" class="drawer-logo" width="100">
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="drawer-content">
+      <ul class="drawer-list">
+        <li><a href="#hero" class="drawer-link">Home</a></li>
+        <li><a href="#services" class="drawer-link">Services</a></li>
+        <li><a href="#work" class="drawer-link">Work</a></li>
+        <li><a href="#about" class="drawer-link">About</a></li>
+        <li><a href="#contact" class="drawer-link">Contact</a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a href="#contact" class="btn-primary drawer-cta">
+          <span>Start a Project</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <p class="drawer-meta">Uğur Can Kaya — Independent Design Studio</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      
+      <div class="container hero-container">
+        <div class="hero-content">
+          <!-- Small Eyebrow -->
+          <div class="hero-eyebrow load-reveal" style="--delay: 180ms;">
+            <span class="eyebrow-dash" aria-hidden="true"></span>
+            <span class="eyebrow-text">UCK DESIGNS</span>
+          </div>
+
+          <!-- Main Headline -->
+          <h1 class="hero-headline">
+            <span class="heading-mask"><span class="headline-line load-reveal line-white" style="--delay: 340ms;">IDEAS.</span></span>
+            <span class="heading-mask"><span class="headline-line load-reveal line-yellow" style="--delay: 480ms;">VISUALLY</span></span>
+            <span class="heading-mask"><span class="headline-line load-reveal line-yellow" style="--delay: 620ms;">STRONG.</span></span>
+          </h1>
+
+          <!-- Supporting Text -->
+          <p class="hero-description load-reveal" style="--delay: 780ms;">
+            Independent design studio crafting bold identities, digital experiences and visuals that make brands stand out.
+          </p>
+
+          <!-- Desktop CTA Buttons (Preserved for desktop) -->
+          <div class="hero-actions desktop-hero-actions load-reveal" style="--delay: 940ms;">
+            <a href="#contact" class="btn-primary">
+              <span>Start a Project</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#work" class="btn-secondary">
+              <span>View Work</span>
+            </a>
+          </div>
+
+          <!-- Dedicated Mobile CTA Buttons (70-80% width, stacked vertically) -->
+          <div class="hero-actions mobile-hero-actions load-reveal" style="--delay: 900ms;">
+            <a href="#work" class="btn-primary mobile-btn-work">
+              <span>VIEW WORK</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#contact" class="btn-outline mobile-btn-talk">
+              <span>LET'S TALK</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dedicated Mobile Visual Area (Below text and buttons) -->
+      <div class="hero-mobile-visual load-reveal" style="--delay: 1050ms;">
+        <div class="hero-mobile-visual-overlay" aria-hidden="true"></div>
+      </div>
+
+      <!-- Dedicated Mobile Scroll Indicator -->
+      <a href="#services" class="mobile-scroll-explore load-reveal" style="--delay: 1200ms;" aria-label="Scroll to explore">
+        <span class="mobile-scroll-text">SCROLL TO EXPLORE</span>
+        <span class="mobile-scroll-arrow" aria-hidden="true">↓</span>
+      </a>
+
+      <!-- Desktop Scroll Indicator -->
+      <a href="#services" class="hero-scroll-indicator" aria-label="Scroll to services">
+        <span class="scroll-label">SCROLL</span>
+        <span class="scroll-line">
+          <span class="scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- SELECTED WORK SECTION -->
+    <section id="work" class="section work-section">
+      <div class="container work-container">
+        <!-- Section Header with generous breathing room -->
+        <div class="work-header reveal">
+          <div class="section-badge">
+            <span class="badge-dot"></span>
+            <span>PORTFOLIO</span>
+          </div>
+          <h2 class="work-title">
+            <span class="heading-mask"><span class="heading-mask-inner">SELECTED WORK</span></span>
+          </h2>
+        </div>
+
+        <!-- Asymmetric Editorial Portfolio Layout -->
+        <div class="work-showcase">
+          <!-- Project 01: Large Featured Project (Full Width) -->
+          <article class="project-case project-case-featured reveal" data-project="01">
+            <div class="project-media">
+              <div class="project-image-wrap aspect-featured">
+                <svg class="project-artwork" viewBox="0 0 1360 765" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project 01 Artwork — Brand Identity & Visual System">
+                  <!-- Dark Textured Foundation -->
+                  <rect width="1360" height="765" fill="#141412" />
+                  
+                  <!-- Subtle Coordinate Grid Lines -->
+                  <line x1="80" y1="0" x2="80" y2="765" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                  <line x1="680" y1="0" x2="680" y2="765" stroke="rgba(255,255,255,0.05)" stroke-width="1" stroke-dasharray="4 8" />
+                  <line x1="1280" y1="0" x2="1280" y2="765" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                  <line x1="0" y1="90" x2="1360" y2="90" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                  <line x1="0" y1="675" x2="1360" y2="675" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+
+                  <!-- Architectural Corner Crop Marks -->
+                  <path d="M60 110 V90 H80" stroke="#FFDD00" stroke-width="2" />
+                  <path d="M1300 110 V90 H1280" stroke="#FFDD00" stroke-width="2" />
+                  <path d="M60 655 V675 H80" stroke="#FFDD00" stroke-width="2" />
+                  <path d="M1300 655 V675 H1280" stroke="#FFDD00" stroke-width="2" />
+
+                  <!-- Central Typographic Specimen & Geometric Art -->
+                  <g transform="translate(100, 150)">
+                    <!-- Huge Brand Typographic Layer -->
+                    <text x="0" y="90" font-family="'Syne', sans-serif" font-size="78" font-weight="800" fill="#FFFFFF" letter-spacing="-0.03em">TYPOGRAPHIC</text>
+                    <text x="0" y="170" font-family="'Syne', sans-serif" font-size="78" font-weight="800" fill="#FFDD00" letter-spacing="-0.03em">ARCHITECTURE.</text>
+                    <text x="0" y="240" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="600" fill="#8E8E89" letter-spacing="0.25em">UCK BRAND SYSTEM // CASE STUDY SPECIMEN 01</text>
+                    
+                    <!-- Meta Column Details -->
+                    <g transform="translate(0, 320)">
+                      <rect x="0" y="0" width="180" height="2" fill="#FFDD00" />
+                      <text x="0" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.15em">DISCIPLINE</text>
+                      <text x="0" y="52" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="400" fill="#8E8E89">Brand Identity &amp; System</text>
+                      
+                      <text x="260" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.15em">LOCATION</text>
+                      <text x="260" y="52" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="400" fill="#8E8E89">41.0082° N, 28.9784° E</text>
+
+                      <text x="520" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.15em">PRODUCTION</text>
+                      <text x="520" y="52" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="400" fill="#8E8E89">Complete Identity Suite</text>
+                    </g>
+                  </g>
+
+                  <!-- Right-side Graphic Composition -->
+                  <g transform="translate(860, 160)">
+                    <!-- Big Bold Editorial Yellow Shape -->
+                    <circle cx="230" cy="230" r="200" fill="none" stroke="#FFDD00" stroke-width="4" />
+                    <circle cx="230" cy="230" r="140" fill="#1B1B19" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                    <!-- Geometric Yellow Wedge -->
+                    <path d="M230 230 L370 230 A140 140 0 0 0 230 90 Z" fill="#FFDD00" />
+                    <!-- Diagonal Rule -->
+                    <line x1="0" y1="420" x2="440" y2="40" stroke="#FFDD00" stroke-width="2" />
+                    <!-- Editorial Monogram Stamp -->
+                    <rect x="180" y="195" width="100" height="70" fill="#141412" stroke="#FFDD00" stroke-width="2" />
+                    <text x="230" y="242" font-family="'Syne', sans-serif" font-size="32" font-weight="800" fill="#FFDD00" text-anchor="middle">UCK</text>
+                  </g>
+                </svg>
+              </div>
+              <div class="project-hover-curtain">
+                <span class="view-project-btn">VIEW PROJECT <span class="btn-arrow" aria-hidden="true">↗</span></span>
+              </div>
+            </div>
+            <div class="project-caption">
+              <div class="project-meta-line">
+                <span class="project-num">01 /</span>
+                <span class="project-category">Brand Identity &amp; System</span>
+                <span class="project-meta-sep">•</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Project 01</h3>
+              <p class="project-desc">Complete visual branding, custom typography hierarchy, and collateral package for a contemporary brand.</p>
+            </div>
+          </article>
+
+          <!-- Row: Project 02 + Project 03 (Two-Column Layout) -->
+          <div class="work-duo-row">
+            <!-- Project 02 -->
+            <article class="project-case reveal" data-project="02">
+              <div class="project-media">
+                <div class="project-image-wrap aspect-duo">
+                  <svg class="project-artwork" viewBox="0 0 660 480" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project 02 Artwork — Social Media Design">
+                    <!-- Dark Background -->
+                    <rect width="660" height="480" fill="#131311" />
+                    
+                    <!-- Swiss Grid Lines -->
+                    <line x1="40" y1="0" x2="40" y2="480" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                    <line x1="620" y1="0" x2="620" y2="480" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                    <line x1="0" y1="50" x2="660" y2="50" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                    <line x1="0" y1="430" x2="660" y2="430" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+
+                    <!-- Bold Dynamic Geometry -->
+                    <polygon points="40,50 320,50 160,430 40,430" fill="#1A1A18" />
+                    <line x1="320" y1="50" x2="160" y2="430" stroke="#FFDD00" stroke-width="3" />
+
+                    <!-- Kinetic Vertical Rhythm Bars -->
+                    <rect x="420" y="80" width="16" height="120" fill="#FFDD00" />
+                    <rect x="450" y="110" width="16" height="90" fill="#FFFFFF" opacity="0.6" />
+                    <rect x="480" y="60" width="16" height="140" fill="#1E1E1C" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+                    <rect x="510" y="130" width="16" height="70" fill="#FFDD00" />
+
+                    <!-- Typographic Composition -->
+                    <g transform="translate(60, 240)">
+                      <text x="0" y="45" font-family="'Syne', sans-serif" font-size="44" font-weight="800" fill="#FFFFFF" letter-spacing="-0.03em">KINETIC</text>
+                      <text x="0" y="92" font-family="'Syne', sans-serif" font-size="44" font-weight="800" fill="#FFDD00" letter-spacing="-0.03em">FEED.</text>
+                      <text x="0" y="132" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#8E8E89" letter-spacing="0.2em">SOCIAL CAMPAIGN DIRECTION // 02</text>
+                    </g>
+
+                    <!-- Editorial Code Stamp -->
+                    <text x="60" y="85" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#FFDD00" letter-spacing="0.2em">02 / SOCIAL</text>
+                    <text x="590" y="415" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#646460" text-anchor="end">9:16 FEED MATRIX</text>
+                  </svg>
+                </div>
+                <div class="project-hover-curtain">
+                  <span class="view-project-btn">VIEW PROJECT <span class="btn-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </div>
+              <div class="project-caption">
+                <div class="project-meta-line">
+                  <span class="project-num">02 /</span>
+                  <span class="project-category">Social Media Design</span>
+                  <span class="project-meta-sep">•</span>
+                  <span class="project-year">2025</span>
+                </div>
+                <h3 class="project-title">Project 02</h3>
+                <p class="project-desc">High-retention social campaign templates, editorial layouts, and kinetic motion assets.</p>
+              </div>
+            </article>
+
+            <!-- Project 03 -->
+            <article class="project-case reveal" data-project="03">
+              <div class="project-media">
+                <div class="project-image-wrap aspect-duo">
+                  <svg class="project-artwork" viewBox="0 0 660 480" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project 03 Artwork — UI/UX Design">
+                    <!-- Dark Background -->
+                    <rect width="660" height="480" fill="#141412" />
+
+                    <!-- Interface Grid Specimen -->
+                    <rect x="40" y="45" width="580" height="390" fill="#1A1A18" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+                    <line x1="40" y1="100" x2="620" y2="100" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+                    
+                    <!-- UI Specimen Navigation Dots -->
+                    <circle cx="70" cy="72" r="5" fill="#FFDD00" />
+                    <circle cx="90" cy="72" r="5" fill="#2E2E2B" />
+                    <circle cx="110" cy="72" r="5" fill="#2E2E2B" />
+                    <text x="590" y="77" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#FFDD00" text-anchor="end" letter-spacing="0.15em">SYSTEM MATRIX</text>
+
+                    <!-- Digital Layout Architecture -->
+                    <g transform="translate(70, 135)">
+                      <rect x="0" y="0" width="300" height="150" fill="#131311" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+                      <text x="25" y="50" font-family="'Syne', sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="-0.03em">DIGITAL</text>
+                      <text x="25" y="90" font-family="'Syne', sans-serif" font-size="34" font-weight="800" fill="#FFDD00" letter-spacing="-0.03em">EXPERIENCE.</text>
+                      <text x="25" y="125" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#8E8E89" letter-spacing="0.2em">RESPONSIVE DESIGN SYSTEM</text>
+
+                      <!-- Wireframe Side Columns -->
+                      <rect x="330" y="0" width="190" height="70" fill="#131311" stroke="#FFDD00" stroke-width="1" stroke-dasharray="3 3" />
+                      <text x="350" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#FFDD00" letter-spacing="0.1em">03 // PROTOTYPE</text>
+
+                      <rect x="330" y="85" width="190" height="65" fill="#131311" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+                      <line x1="350" y1="110" x2="490" y2="110" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+                      <line x1="350" y1="125" x2="450" y2="125" stroke="#FFDD00" stroke-width="2" />
+                    </g>
+
+                    <!-- Bottom Ruler -->
+                    <g transform="translate(70, 340)">
+                      <line x1="0" y1="0" x2="520" y2="0" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                      <line x1="0" y1="0" x2="0" y2="15" stroke="#FFDD00" stroke-width="2" />
+                      <line x1="130" y1="0" x2="130" y2="10" stroke="rgba(255,255,255,0.3)" stroke-width="1" />
+                      <line x1="260" y1="0" x2="260" y2="15" stroke="#FFDD00" stroke-width="2" />
+                      <line x1="390" y1="0" x2="390" y2="10" stroke="rgba(255,255,255,0.3)" stroke-width="1" />
+                      <line x1="520" y1="0" x2="520" y2="15" stroke="#FFDD00" stroke-width="2" />
+                      <text x="0" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#646460" letter-spacing="0.15em">SCALE: 8PX BASE GRID / 100% VECTOR PRECISION</text>
+                    </g>
+                  </svg>
+                </div>
+                <div class="project-hover-curtain">
+                  <span class="view-project-btn">VIEW PROJECT <span class="btn-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </div>
+              <div class="project-caption">
+                <div class="project-meta-line">
+                  <span class="project-num">03 /</span>
+                  <span class="project-category">UI/UX &amp; Digital Design</span>
+                  <span class="project-meta-sep">•</span>
+                  <span class="project-year">2024</span>
+                </div>
+                <h3 class="project-title">Project 03</h3>
+                <p class="project-desc">Editorial web experience and intuitive interface architecture designed for impact and clarity.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 04: Large Horizontal Project (Full Width) -->
+          <article class="project-case project-case-panoramic reveal" data-project="04">
+            <div class="project-media">
+              <div class="project-image-wrap aspect-panoramic">
+                <svg class="project-artwork" viewBox="0 0 1360 620" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project 04 Artwork — Creative Direction">
+                  <!-- Dark Rich Foundation -->
+                  <rect width="1360" height="620" fill="#131311" />
+
+                  <!-- Boundary Grid -->
+                  <line x1="80" y1="0" x2="80" y2="620" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                  <line x1="1280" y1="0" x2="1280" y2="620" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                  <line x1="0" y1="60" x2="1360" y2="60" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                  <line x1="0" y1="560" x2="1360" y2="560" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+
+                  <!-- Left Bold Typographic Monolith -->
+                  <g transform="translate(100, 130)">
+                    <text x="0" y="80" font-family="'Syne', sans-serif" font-size="74" font-weight="800" fill="#FFFFFF" letter-spacing="-0.04em">FORM FOLLOWS</text>
+                    <text x="0" y="155" font-family="'Syne', sans-serif" font-size="74" font-weight="800" fill="#FFDD00" letter-spacing="-0.04em">EMOTION.</text>
+                    <text x="0" y="220" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="600" fill="#8E8E89" letter-spacing="0.25em">UCK CREATIVE DIRECTION // MULTICHANNEL CAMPAIGN SPECIMEN</text>
+
+                    <!-- Editorial Index Badges -->
+                    <g transform="translate(0, 275)">
+                      <rect x="0" y="0" width="140" height="34" fill="#FFDD00" />
+                      <text x="70" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#1D1D1B" text-anchor="middle" letter-spacing="0.1em">04 / ART DIR.</text>
+
+                      <rect x="155" y="0" width="180" height="34" fill="#1D1D1B" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                      <text x="245" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.1em">STRICT CONTRAST</text>
+
+                      <rect x="350" y="0" width="180" height="34" fill="#1D1D1B" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                      <text x="440" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#8E8E89" text-anchor="middle" letter-spacing="0.1em">PACKAGING SUITE</text>
+                    </g>
+                  </g>
+
+                  <!-- Right Visual Monolith Sculpture -->
+                  <g transform="translate(900, 100)">
+                    <rect x="60" y="40" width="280" height="380" fill="#1A1A18" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+                    <!-- Yellow Accent Block -->
+                    <rect x="100" y="80" width="200" height="220" fill="#FFDD00" />
+                    <!-- Black Cutout Monogram -->
+                    <text x="200" y="215" font-family="'Syne', sans-serif" font-size="64" font-weight="800" fill="#1D1D1B" text-anchor="middle" letter-spacing="-0.04em">UCK</text>
+                    <!-- Framing Line -->
+                    <line x1="20" y1="400" x2="380" y2="400" stroke="#FFDD00" stroke-width="2" />
+                    <text x="200" y="430" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#646460" text-anchor="middle" letter-spacing="0.2em">CAMPAIGN SPECIMEN // 2024</text>
+                  </g>
+                </svg>
+              </div>
+              <div class="project-hover-curtain">
+                <span class="view-project-btn">VIEW PROJECT <span class="btn-arrow" aria-hidden="true">↗</span></span>
+              </div>
+            </div>
+            <div class="project-caption">
+              <div class="project-meta-line">
+                <span class="project-num">04 /</span>
+                <span class="project-category">Creative Direction</span>
+                <span class="project-meta-sep">•</span>
+                <span class="project-year">2024</span>
+              </div>
+              <h3 class="project-title">Project 04</h3>
+              <p class="project-desc">Multichannel campaign art direction, packaging concepts, and cohesive brand storytelling.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Minimal Bottom Link -->
+        <div class="work-footer-row reveal">
+          <a href="#contact" class="view-all-projects-link">
+            <span>VIEW ALL PROJECTS</span>
+            <span class="link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">
+            <span class="badge-dot"></span>
+            <span>CAPABILITIES</span>
+          </div>
+          <h2 class="section-title">
+            <span class="heading-mask"><span class="heading-mask-inner">Services</span></span>
+          </h2>
+          <p class="section-subtitle">
+            Focused disciplines dedicated to building iconic, coherent and memorable visual presences.
+          </p>
+        </div>
+
+        <!-- Clean Numbered Services List -->
+        <div class="services-list" role="list">
+          <!-- 01 -->
+          <div class="service-item reveal" role="listitem">
+            <div class="service-main">
+              <span class="service-number">01</span>
+              <div class="service-header-group">
+                <h3 class="service-title">Brand Identity</h3>
+                <span class="service-tag">Logo • Systems • Guidelines</span>
+              </div>
+            </div>
+            <div class="service-details">
+              <p class="service-description">
+                Comprehensive visual systems, logo design, bespoke brand guidelines, and distinctive brand assets engineered to give your business an undeniable presence in its industry.
+              </p>
+            </div>
+            <div class="service-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <!-- 02 -->
+          <div class="service-item reveal" role="listitem">
+            <div class="service-main">
+              <span class="service-number">02</span>
+              <div class="service-header-group">
+                <h3 class="service-title">Social Media Design</h3>
+                <span class="service-tag">Campaigns • Content • Feed Systems</span>
+              </div>
+            </div>
+            <div class="service-details">
+              <p class="service-description">
+                High-impact social media creatives, campaign visual directions, scalable layout systems, and eye-catching content design optimized for engagement and brand recall.
+              </p>
+            </div>
+            <div class="service-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <!-- 03 -->
+          <div class="service-item reveal" role="listitem">
+            <div class="service-main">
+              <span class="service-number">03</span>
+              <div class="service-header-group">
+                <h3 class="service-title">UI/UX Design</h3>
+                <span class="service-tag">Web • Mobile • Digital Experience</span>
+              </div>
+            </div>
+            <div class="service-details">
+              <p class="service-description">
+                Intuitive web and mobile interfaces, responsive design systems, and thoughtful digital experiences combining aesthetic rigor with seamless user interaction.
+              </p>
+            </div>
+            <div class="service-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <!-- 04 -->
+          <div class="service-item reveal" role="listitem">
+            <div class="service-main">
+              <span class="service-number">04</span>
+              <div class="service-header-group">
+                <h3 class="service-title">Creative Direction</h3>
+                <span class="service-tag">Concept • Art Direction • Strategy</span>
+              </div>
+            </div>
+            <div class="service-details">
+              <p class="service-description">
+                Strategic creative guidance, conceptual development, visual storytelling, and unified art direction to turn abstract ideas into resonant visual executions.
+              </p>
+            </div>
+            <div class="service-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <!-- 05 -->
+          <div class="service-item reveal" role="listitem">
+            <div class="service-main">
+              <span class="service-number">05</span>
+              <div class="service-header-group">
+                <h3 class="service-title">Digital Design</h3>
+                <span class="service-tag">Editorial • Collateral • Key Visuals</span>
+              </div>
+            </div>
+            <div class="service-details">
+              <p class="service-description">
+                Editorial digital layouts, pitch presentations, motion-ready graphic elements, and bespoke marketing collateral crafted with precision and balance.
+              </p>
+            </div>
+            <div class="service-arrow" aria-hidden="true">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Text Content -->
+          <div class="about-content reveal">
+            <div class="section-badge">
+              <span class="badge-dot"></span>
+              <span>ABOUT THE STUDIO</span>
+            </div>
+
+            <h2 class="about-heading">
+              <span class="heading-mask"><span class="heading-mask-inner">DESIGN THAT MAKES AN IMPACT.</span></span>
+            </h2>
+
+            <div class="about-body">
+              <p class="about-lead">
+                UCK Designs is the independent creative practice of <span class="highlight-name">Uğur Can Kaya</span>, focused on building distinctive visual identities and digital experiences.
+              </p>
+              <p class="about-text">
+                Operating with a philosophy centered on bold contrast, rigorous typography, and functional simplicity, UCK Designs partners with businesses and innovators who value standout aesthetic distinction.
+              </p>
+              <p class="about-text">
+                Every project begins with a clear conceptual foundation, eliminating the superfluous to ensure the message cuts through the noise with clarity, power, and enduring value.
+              </p>
+            </div>
+
+            <div class="about-credo">
+              <div class="credo-item">
+                <span class="credo-number">01</span>
+                <h4 class="credo-title">Purpose-Driven</h4>
+                <p class="credo-desc">No decorative fluff. Every line, color, and typeface choice serves the core brand objective.</p>
+              </div>
+              <div class="credo-item">
+                <span class="credo-number">02</span>
+                <h4 class="credo-title">Visual Rigor</h4>
+                <p class="credo-desc">Uncompromising attention to proportion, spatial tension, and distinctive contrast.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Studio / Portrait Visual Placeholder -->
+          <div class="about-media reveal">
+            <div class="portrait-frame">
+              <div class="portrait-placeholder">
+                <div class="portrait-corner top-left" aria-hidden="true"></div>
+                <div class="portrait-corner top-right" aria-hidden="true"></div>
+                <div class="portrait-corner bottom-left" aria-hidden="true"></div>
+                <div class="portrait-corner bottom-right" aria-hidden="true"></div>
+
+                <div class="portrait-graphic">
+                  <div class="portrait-monogram">UCK</div>
+                  <div class="portrait-scanline" aria-hidden="true"></div>
+                  <p class="portrait-tagline">STUDIO & PORTRAIT PLACEHOLDER</p>
+                  <p class="portrait-subtext">Uğur Can Kaya • Founder & Lead Designer</p>
+                </div>
+              </div>
+              <div class="portrait-caption">
+                <span class="caption-name">Uğur Can Kaya</span>
+                <span class="caption-role">Independent Graphic Designer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-header">
+            <div class="section-badge">
+              <span class="badge-dot"></span>
+              <span>GET IN TOUCH</span>
+            </div>
+
+            <!-- Requested large text -->
+            <h2 class="contact-hero-text">
+              <span class="heading-mask"><span class="heading-mask-inner ch-line">HAVE A PROJECT?</span></span>
+              <span class="heading-mask"><span class="heading-mask-inner ch-line">LET’S MAKE IT</span></span>
+              <span class="heading-mask"><span class="heading-mask-inner ch-line text-yellow">STAND OUT.</span></span>
+            </h2>
+
+            <p class="contact-lead">
+              Whether you are launching a new venture, redefining an existing brand, or looking for bespoke visual direction, let's create something memorable together.
+            </p>
+
+            <div class="contact-action-wrapper">
+              <a href="mailto:ugurcankaya@ultraslanlise.org" class="btn-primary contact-cta-btn" id="open-inquiry-btn">
+                <span>Direct Inquiry</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Real Contact Information Layout (Verified Contact Details) -->
+          <div class="contact-info-layout" id="contact-info-layout">
+            <!-- Column 1: Direct Inquiry -->
+            <div class="contact-col contact-col-inquiry">
+              <span class="meta-label">DIRECT INQUIRY</span>
+              <a href="mailto:ugurcankaya@ultraslanlise.org" class="contact-direct-link" aria-label="Send direct email to ugurcankaya@ultraslanlise.org">
+                <span class="direct-main-text">ugurcankaya@ultraslanlise.org</span>
+                <span class="direct-action-text">EMAIL <span class="action-arrow" aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+
+            <!-- Column 2: Direct Call -->
+            <div class="contact-col contact-col-call">
+              <span class="meta-label">DIRECT CALL</span>
+              <a href="tel:+905523901136" class="contact-direct-link" aria-label="Call +90 552 390 11 36">
+                <span class="direct-main-text">+90 552 390 11 36</span>
+                <span class="direct-action-text">CALL <span class="action-arrow" aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+
+            <!-- Column 3: Channels -->
+            <div class="contact-col contact-col-channels">
+              <span class="meta-label">CHANNELS</span>
+              <ul class="contact-channels-list">
+                <li class="channel-item">
+                  <a href="https://www.instagram.com/uckdesigns/" class="channel-link" target="_blank" rel="noopener noreferrer">
+                    <span class="channel-entity">UCK Designs</span>
+                    <span class="channel-sep">—</span>
+                    <span class="channel-platform">Instagram</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li class="channel-item">
+                  <a href="https://www.instagram.com/ugurrcnkaya/" class="channel-link" target="_blank" rel="noopener noreferrer">
+                    <span class="channel-entity">Uğur Can Kaya</span>
+                    <span class="channel-sep">—</span>
+                    <span class="channel-platform">Instagram</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li class="channel-item">
+                  <a href="https://armut.com/hizmetveren/ugur-can-kaya-istanbul-sancaktepe-sosyal-medya-tasarim_83168092" class="channel-link" target="_blank" rel="noopener noreferrer">
+                    <span class="channel-entity">Uğur Can Kaya</span>
+                    <span class="channel-sep">—</span>
+                    <span class="channel-platform">Armut</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MINIMAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand-col">
+        <a href="#hero" class="footer-logo-link" aria-label="UCK Designs Home">
+          <img src="./assets/logo.png" alt="UCK Designs Logo" class="footer-logo" width="100">
+        </a>
+        <p class="footer-brand-meta">
+          <strong>UCK Designs</strong> &bull; The independent creative practice of <strong>Uğur Can Kaya</strong>.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <ul class="footer-links">
+          <li><a href="#hero" class="footer-link">Home</a></li>
+          <li><a href="#services" class="footer-link">Services</a></li>
+          <li><a href="#work" class="footer-link">Work</a></li>
+          <li><a href="#about" class="footer-link">About</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-bottom-col">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> UCK Designs. All Rights Reserved.
+        </p>
+        <a href="#hero" class="back-to-top" aria-label="Back to top of page">
+          <span>Back to Top</span>
+          <span class="btt-arrow" aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
